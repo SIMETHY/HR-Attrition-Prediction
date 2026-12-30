@@ -1,5 +1,7 @@
 # 🧑‍💼 HR Attrition Prediction using Machine Learning
 
+Dashboard link: https://hr-attrition-prediction-dv.streamlit.app/
+
 ## 📌 Project Overview
 Employee attrition is a major challenge for organizations, leading to productivity loss and increased hiring costs. This project builds a **Machine Learning classification model** to predict whether an employee will leave the company.
 
